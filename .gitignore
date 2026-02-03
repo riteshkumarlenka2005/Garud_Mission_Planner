@@ -1,2 +1,20 @@
-node_modules 
-dist 
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.local
+
+# Editor & history
+.vscode/
+.history/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,104 @@
+@import './fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+    /* Light Mode (Variables) - Refined "Off-White" Strategy */
+    :root {
+        --background: #F1F5F9;
+        /* Slate 100 - Off-white canvas */
+        --foreground: #0F172A;
+        /* Slate 900 - Sharp text */
+
+        --primary: #0F766E;
+        --primary-foreground: #FFFFFF;
+
+        --secondary: #16A34A;
+        --secondary-foreground: #FFFFFF;
+
+        --destructive: #EF4444;
+        --destructive-foreground: #FFFFFF;
+
+        --muted: #E2E8F0;
+        /* Slate 200 - darker for visible muted backgrounds */
+        --muted-foreground: #64748B;
+
+        --accent: #FFFFFF;
+        /* White accent on off-white background */
+        --accent-foreground: #0F172A;
+
+        --accent-teal: #0D9488;
+        --accent-green: #15803D;
+        --accent-purple: #7E22CE;
+
+        /* Glass: Frosted White look */
+        --glass-background: rgba(255, 255, 255, 0.7);
+        --glass-border: rgba(148, 163, 184, 0.2);
+        /* Slate 400 at 20% opacity */
+
+        --card: #FFFFFF;
+        /* Pure white cards pop against #F1F5F9 */
+        --card-foreground: #0F172A;
+
+        --popover: #FFFFFF;
+        --popover-foreground: #0F172A;
+
+        --border: #CBD5E1;
+        /* Slate 300 - clear borders */
+        --input: #CBD5E1;
+        --ring: #0D9488;
+
+        --radius: 0.5rem;
+    }
+
+    /* Dark Mode (Variables) - Preserving original hardcoded values */
+    .dark {
+        --background: #0A0A0A;
+        --foreground: #E0E0E0;
+
+        --primary: #00FFFF;
+        --primary-foreground: #000000;
+
+        --secondary: #39FF14;
+        --secondary-foreground: #000000;
+
+        --destructive: #FF0000;
+        --destructive-foreground: #FFFFFF;
+
+        --muted: #1A1A1A;
+        --muted-foreground: #A1A1AA;
+
+        --accent: #1A1A1A;
+        --accent-foreground: #E0E0E0;
+
+        --accent-teal: #00FFFF;
+        --accent-green: #39FF14;
+        --accent-purple: #BF00FF;
+
+        --glass-background: rgba(255, 255, 255, 0.05);
+        --glass-border: rgba(0, 255, 255, 0.2);
+
+        --card: #0A0A0A;
+        --card-foreground: #E0E0E0;
+
+        --popover: #0A0A0A;
+        --popover-foreground: #E0E0E0;
+
+        --border: #1A1A1A;
+        --input: #1A1A1A;
+        --ring: #00FFFF;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
