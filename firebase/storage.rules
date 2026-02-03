@@ -1,0 +1,22 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Images - read only for frontend
+    match /images/{allPaths=**} {
+      allow read: if true;
+      allow write: if false; // Only backend can write
+    }
+    
+    // Videos - read only for frontend
+    match /videos/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // Thumbnails - read only
+    match /thumbnails/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

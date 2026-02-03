@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Mission data - read only for frontend
+    match /missions/{missionId} {
+      allow read: if true;
+      allow write: if false; // Only backend can write
+    }
+    
+    // Telemetry logs - read only
+    match /telemetry/{logId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // Events - read only
+    match /events/{eventId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // Images metadata - read only
+    match /images/{imageId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // Videos metadata - read only  
+    match /videos/{videoId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // System health - read only
+    match /system/{component} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // System specifications - read only
+    match /systemspecs/{specId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
